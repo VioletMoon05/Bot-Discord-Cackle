@@ -1,4 +1,4 @@
-# 🤖 Bot-Discord-Cackle
+#  Bot-Discord-Cackle
 
 > Discord AI Chatbot viết bằng **TypeScript**, kết hợp **Discord.js v14** và **Google Gemini** — cà khịa có duyên, hóm hỉnh như bạn bè trong group nhưng thông tin luôn chuẩn xác, minh bạch và không văng tục.
 
