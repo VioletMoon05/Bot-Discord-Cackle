@@ -1,0 +1,32 @@
+{
+  "name": "discord-corta-ai-bot",
+  "version": "1.0.0",
+  "description": "Discord AI chatbot bằng TypeScript với phong cách cợt nhã, thông minh, chính xác và không nói bậy",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "ai",
+    "typescript",
+    "gemini",
+    "chatbot"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "discord.js": "^14.18.0",
+    "dotenv": "^16.4.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.1",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3"
+  }
+}
